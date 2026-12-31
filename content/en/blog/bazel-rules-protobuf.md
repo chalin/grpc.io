@@ -1,10 +1,7 @@
 ---
 title: Building gRPC services with bazel and rules_protobuf
 date: 2016-10-13
-author:
-  name: Paul Cody Johnston
-  link: https://pubref.org
-  position: PubRef.org
+author: "[Paul Cody Johnston](https://pubref.org) (PubRef.org)"
 thumbnail: https://avatars3.githubusercontent.com/u/10408150?v=3&s=200
 ---
 

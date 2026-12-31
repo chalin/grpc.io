@@ -2,10 +2,7 @@
 title: gRPC-Go Engineering Practices
 date: 2018-01-22
 spelling: cSpell:ignore Fawley godoc rebases SLOs untriaged
-author:
-  name: Doug Fawley
-  link: https://github.com/dfawley
-  position: gRPC-Go Team Lead, Google
+author: "[Doug Fawley](https://github.com/dfawley) (gRPC-Go Team Lead, Google)"
 ---
 
 It's the start of the new year, and almost the end of my first full year on the

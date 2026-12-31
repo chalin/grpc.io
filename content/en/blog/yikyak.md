@@ -1,12 +1,7 @@
 ---
 title: Migration to Google Cloud Platform — gRPC & grpc-gateway
 date: 2017-04-12
-author:
-  name: Miguel Mendez
-  link: https://www.linkedin.com/in/miguel-mendez-008231
-  position: "[Yik Yak](https://yikyakapp.com)"
-  blurb: |
-    This post was originally a part of the [Yik Yak Engineering Blog](https://medium.com/yik-yak-eng) which focused on sharing the lessons learned as we evolved Yik Yak from early-stage startup code running in Amazon Web Services to an eventual incremental rewrite, re-architecture, and live-migration to Google Cloud Platform.
+author: "[Miguel Mendez](https://www.linkedin.com/in/miguel-mendez-008231) ([Yik Yak](https://yikyakapp.com))"
 thumbnail: https://cdn-images-1.medium.com/max/1600/0*qYehJ2DvPgFcG_nX.
 ---
 
@@ -227,6 +222,4 @@ REST APIs have their issues, but they are not going away anytime soon. If you ar
 
 Having discussed our use of Go, gRPC and Google Cloud Platform, we are ready to discuss how we built a new geo store on top of Google Bigtable and the Google S2 Library — the subject of our next post.
 
-
-
-
+_This post was originally a part of the [Yik Yak Engineering Blog](https://medium.com/yik-yak-eng) which focused on sharing the lessons learned as we evolved Yik Yak from early-stage startup code running in Amazon Web Services to an eventual incremental rewrite, re-architecture, and live-migration to Google Cloud Platform._

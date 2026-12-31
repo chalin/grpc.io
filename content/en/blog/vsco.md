@@ -1,13 +1,9 @@
 ---
 title: gRPC at VSCO
 date: 2016-09-06
-authors:
-- name: Robert Sayre
-  position: VSCO
-- name: Melinda Lu
-  position: VSCO
-blurb: |
-  Thanks to the VSCO engineers that worked on this migration: Steven Tang, Sam Bobra, Daniel Song, Lucas Kacher, and many others.
+author: >-
+  Robert Sayre (VSCO),
+  Melinda Lu (VSCO)
 thumbnail: ../img/vsco-logo.png?raw=true
 ---
 
@@ -35,6 +31,4 @@ From S3, we run computations on our data using Apache Spark, which can use our p
 
 So far, we’ve had good luck with gRPC and Protocol Buffers. They don’t eliminate every integration headache. However it’s easy to see how they help our engineers avoid writing a lot of boilerplate RPC code, while side-stepping the endless data-quality papercuts that come with looser serialization formats.
 
-
-
-
+_Thanks to the VSCO engineers that worked on this migration: Steven Tang, Sam Bobra, Daniel Song, Lucas Kacher, and many others._

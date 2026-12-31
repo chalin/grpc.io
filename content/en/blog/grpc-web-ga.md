@@ -2,13 +2,10 @@
 title: gRPC-Web is Generally Available
 date: 2018-10-23
 spelling: cSpell:ignore Cheung Kailash Sethuraman todos
-authors:
-- name: Luc Perkins
-  position: Developer advocate, [Cloud Native Computing Foundation](https://cncf.io)
-- name: Stanley Cheung
-  position: Google
-- name: Kailash Sethuraman
-  position: Google
+author: >-
+  Luc Perkins (Developer advocate, [Cloud Native Computing Foundation](https://cncf.io)),
+  Stanley Cheung (Google),
+  Kailash Sethuraman (Google)
 ---
 
 We are excited to announce the GA release of

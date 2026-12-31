@@ -2,13 +2,9 @@
 title: Kotlin, meet gRPC
 date: 2020-04-16
 spelling: cSpell:ignore Wasserman
-authors:
-- name: Louis Wasserman
-  link: https://github.com/lowasser
-  position: Software Engineer at Google
-- name: Brent Shaffer
-  link: https://github.com/bshaffer
-  position: Developer Programs Engineer at Google
+author: >-
+  [Louis Wasserman](https://github.com/lowasser) (Software Engineer at Google),
+  [Brent Shaffer](https://github.com/bshaffer) (Developer Programs Engineer at Google)
 ---
 
 As developers work to modernize applications, they need foundational tools that

@@ -1,10 +1,7 @@
 ---
 title: 2017-08-17 Community Meeting Update
 date: 2017-08-17
-author:
-  name: Mya Pitzeruse
-  position: Indeed
-  link: https://www.indeed.com
+author: "[Mya Pitzeruse](https://www.indeed.com) (Indeed)"
 ---
 
 **Next Community Meeting:** Thursday, August 31, 2017 11am Pacific Time (US and Canada)

@@ -2,9 +2,7 @@
 title: Running gRPC and Protobuf on ARM64 (on Linux)
 date: 2021-06-23
 spelling: Tattermusch
-author:
-  name: Jan Tattermusch
-  link: https://github.com/jtattermusch
+author: "[Jan Tattermusch](https://github.com/jtattermusch)"
 ---
 
 ARM processors have recently been gaining importance in many areas of compute, including those that were traditionally considered to be an x86_64-only domain. Thanks to the momentum around the ARM ecosystem, we can expect adoption of ARM platforms to grow significantly. The same is true for providing software that supports ARM-based platforms.

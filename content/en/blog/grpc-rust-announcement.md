@@ -2,9 +2,7 @@
 title: gRPC-Rust Preview Release
 date: 2026-05-28
 spelling: cSpell:ignore Tokio
-author:
-  name: Doug Fawley
-  position: Google
+author: "Doug Fawley (Google)"
 ---
 
 Today, the gRPC project is excited to share its first preview release of

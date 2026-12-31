@@ -1,10 +1,6 @@
 ---
 title: .NET Core ❤ gRPC
-author:
-  name: Sourabh Shirhatti
-  link: https://twitter.com/sshirhatti
-  position: Program Manager on the .NET team at Microsoft
-  guest: true
+author: "[Sourabh Shirhatti](https://twitter.com/sshirhatti) (Program Manager on the .NET team at Microsoft) | Guest post"
 date: 2019-09-23
 ---
 

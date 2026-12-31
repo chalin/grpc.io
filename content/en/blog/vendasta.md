@@ -1,11 +1,7 @@
 ---
 title: Why we have decided to move our APIs to gRPC
 date: 2016-08-29
-author:
-  name: Dale Hopkins
-  position: CTO, [Vendasta](https://vendasta.com)
-  guest: true
-  blurb: Originally written by Dale Hopkins with additional content by Lisa Carey and others at Google
+author: "Dale Hopkins (CTO, [Vendasta](https://vendasta.com)) | Guest post"
 thumbnail: /img/vend-icon.png?raw=true
 ---
 
@@ -30,3 +26,5 @@ The third benefit was the switch from JSON to protocol buffers, which works very
 The final benefit of gRPC was our ability to quickly spec endpoints. The proto format for both data and service definition greatly simplifies defining new endpoints and finally allows the succinct definition of endpoint contracts.  This means we are much better able to communicate endpoint specifications between our development teams.  gRPC means that for the first time at our company we are able to simultaneously develop the client and the server side of our APIs!  This means our latency to produce new APIs with the accompanying SDKs has dropped dramatically.  Combined with code generation, it allows us to truly develop clients and servers in parallel.
 
 Our experience with gRPC has been positive, even though it does not eliminate the difficulty of providing endpoints to partners and vendors, and address all of our performance issues. However, it does make improvements to our endpoint performance, integration with those endpoints, and even in delivery of SDKs.
+
+_Originally written by Dale Hopkins with additional content by Lisa Carey and others at Google._

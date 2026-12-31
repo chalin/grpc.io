@@ -2,9 +2,7 @@
 title: The future of gRPC in C# belongs to grpc-dotnet
 date: 2021-05-01
 spelling: cSpell:ignore dotnetcore nuget Tattermusch
-author:
-  name: Jan Tattermusch
-  link: https://github.com/jtattermusch
+author: "[Jan Tattermusch](https://github.com/jtattermusch)"
 ---
 
 **Update 2026-12-07: Official maintenance for `Grpc.Core` on the `v1.46.x` branch will be discontinued shortly. Once discontinued, no further bug fixes or security patches will be issued.**

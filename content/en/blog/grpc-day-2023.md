@@ -1,9 +1,7 @@
 ---
 title: Celebrate gRPC Day
 date: 2024-03-12
-author:
-  name: Ivy Zhuang
-  position: Google
+author: "Ivy Zhuang (Google)"
 ---
 
 The gRPC core engineering team is excited to share a new video playlist that accelerates your getting started with gRPC and helps you better understand recently introduced innovations such as gRPC Microservices Observability in GCP (for the full announcement, see [blog](https://cloud.google.com/blog/products/networking/introducing-grpc-observability-for-microservices) and [codelab](https://cloud.google.com/stackdriver/docs/solutions/grpc).

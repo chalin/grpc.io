@@ -1,9 +1,7 @@
 ---
 title: Visualizing gRPC Language Stacks
 date: 2018-12-11
-author:
-  name: Carl Mastrangelo
-  link: https://carlmastrangelo.com
+author: "[Carl Mastrangelo](https://carlmastrangelo.com)"
 ---
 
 Here is a high level overview of the gRPC Stacks.  Each of the **10** default languages supported by gRPC has multiple layers, allowing you to customize what pieces you want in your application.

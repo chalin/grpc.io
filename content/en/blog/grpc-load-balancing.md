@@ -2,9 +2,7 @@
 title: gRPC Load Balancing
 date: 2017-06-15
 spelling: cSpell:ignore etcd GCLB haproxy lookaside makdharma untrusted
-author:
-  name: makdharma
-  position: Google
+author: "makdharma (Google)"
 ---
 
 This post describes various load balancing scenarios seen when deploying gRPC. If you use [gRPC](/) with multiple backends, this document is for you.

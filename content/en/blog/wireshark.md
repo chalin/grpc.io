@@ -2,11 +2,9 @@
 spelling: cSpell:ignore addressbook Chalin Huang pcapng Qiangxiong subdissectors tcpdump Wireshark
 title: Analyzing gRPC messages using Wireshark
 date: 2021-02-03
-authors:
-- name: Huang Qiangxiong
-  link: https://github.com/huangqiangxiong
-- name: Patrice Chalin (editor)
-  link: https://github.com/chalin
+author: >-
+  [Huang Qiangxiong](https://github.com/huangqiangxiong),
+  [Patrice Chalin (editor)](https://github.com/chalin)
 ---
 
 [Wireshark](https://www.wireshark.org) is an open source network protocol

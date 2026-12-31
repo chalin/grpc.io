@@ -1,10 +1,7 @@
 ---
 title: Take the gRPC Survey!
 date: 2018-08-14
-author:
-  name: Kailash Sethuraman
-  link: https://github.com/hsaliak
-  position: Google
+author: "[Kailash Sethuraman](https://github.com/hsaliak) (Google)"
 ---
 
 ## The gRPC Project wants your feedback!

@@ -1,11 +1,7 @@
 ---
 title: "How robots talk: building distributed robots with gRPC and WebRTC"
 date: 2025-06-18
-author:
-  name: Joyce Lin
-  position: Viam
-  link: https://www.linkedin.com/in/joyce-lin/
-  guest: true
+author: "[Joyce Lin](https://www.linkedin.com/in/joyce-lin/) (Viam) | Guest post"
 ---
 
 If you're building any kind of distributed machine, like robots, drones, or IoT devices, two questions come up fast:

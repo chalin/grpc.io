@@ -1,11 +1,7 @@
 ---
 title: gRPC Project is now 1.0 and ready for production deployments
 date: 2016-08-23
-author:
-  name: Varun Talwar
-  position: Google
-  link: https://cloud.google.com
-  blurb: Originally written by Varun Talwar with additional content by Kailash Sethuraman and others at Google.
+author: "[Varun Talwar](https://cloud.google.com) (Google)"
 thumbnail: ../img/gcp-icon.png?raw=true
 ---
 
@@ -18,3 +14,5 @@ From the beta release, we have made significant strides in the areas of usabilit
 
 Even within Google, we have seen Google cloud APIs like [BigTable](https://cloudplatform.googleblog.com/2015/07/A-Go-client-for-Google-Cloud-Bigtable.html), PubSub, [Speech](https://github.com/GoogleCloudPlatform/java-docs-samples/tree/master/speech/grpc), launch of a gRPC-based API surface leading to ease of use and performance benefits. Products like [Tensorflow](https://research.googleblog.com/2016/02/running-your-models-in-production-with.html) have effectively used gRPC for inter-process communication as well.
 Beyond usage, we are keen to see the contributor community grow with gRPC. We are already starting to see contributions around gRPC in meaningful ways in the [grpc-ecosystem](https://github.com/grpc-ecosystem) organization. We are very happy to see projects like [grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) to enable users to serve REST clients with gRPC based services, [Polyglot](https://github.com/grpc-ecosystem/polyglot) to have a CLI for gRPC, [Prometheus monitoring](https://github.com/grpc-ecosystem/go-grpc-prometheus) of gRPC Services and work with [OpenTracing](https://github.com/grpc-ecosystem/grpc-opentracing). You can suggest and contribute projects to this organization [here](https://docs.google.com/a/google.com/forms/d/119zb79XRovQYafE9XKjz9sstwynCWcMpoJwHgZJvK74/edit). We look forward to working with the community to take the gRPC project to new heights.
+
+_Originally written by Varun Talwar with additional content by Kailash Sethuraman and others at Google._

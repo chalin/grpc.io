@@ -1,9 +1,7 @@
 ---
 title: Dear gRPC
 date: 2019-03-08
-author:
-  name: April Nassi
-  link: http://www.thisisnotapril.com/
+author: "[April Nassi](http://www.thisisnotapril.com/)"
 ---
 
 Dear gRPC,

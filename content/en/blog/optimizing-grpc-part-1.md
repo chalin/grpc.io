@@ -2,10 +2,7 @@
 title: So You Want to Optimize gRPC - Part 1
 date: 2018-03-06
 spelling: cSpell:ignore kvstore Mastrangelo MILLIS OOMs
-author:
-  name: Carl Mastrangelo
-  link: https://github.com/carl-mastrangelo
-  position: Google
+author: "[Carl Mastrangelo](https://github.com/carl-mastrangelo) (Google)"
 ---
 
 A common question with gRPC is how to make it fast.  The gRPC library offers users access to high

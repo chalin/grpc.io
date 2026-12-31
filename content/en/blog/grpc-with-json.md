@@ -2,10 +2,7 @@
 title: gRPC + JSON
 date: 2018-08-15
 spelling: cSpell:ignore Cap’n Gson kvstore Mastrangelo
-author:
-  name: Carl Mastrangelo
-  link: https://carlmastrangelo.com
-  position: Google
+author: "[Carl Mastrangelo](https://carlmastrangelo.com) (Google)"
 ---
 
 So you've bought into this whole RPC thing and want to try it out, but aren't quite sure about Protocol Buffers.  Your existing code encodes your own objects, or perhaps you have code that needs a particular encoding.  What to do?

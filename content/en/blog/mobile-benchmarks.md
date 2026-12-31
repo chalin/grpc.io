@@ -1,10 +1,7 @@
 ---
 title: Mobile Benchmarks
 date: 2016-07-26
-author:
-  name: David Cao
-  position: Google
-  blurb: Originally written by David Cao with additional content by Makarand and others at Google
+author: "David Cao (Google)"
 thumbnail: /img/gcp-icon.png?raw=true
 ---
 
@@ -113,3 +110,5 @@ Only gRPC's unary calls were benchmarked against HTTP, since streaming calls wer
 ## Results
 
 In terms of latency, gRPC is **5x-10x** faster up to the 95th percentile, with averages of around 2 milliseconds for an end-to-end request. For bandwidth, gRPC is about 3x faster for small requests (100-1000 byte payload), and consistently 2x faster for large requests (10kb-100kb payload). To replicate these results or explore in more depth, check out our [repository](https://github.com/david-cao/gRPCBenchmarks).
+
+_Originally written by David Cao with additional content by Makarand and others at Google._

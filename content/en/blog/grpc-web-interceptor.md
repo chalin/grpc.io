@@ -2,7 +2,7 @@
 title: Interceptors in gRPC-Web
 date: 2020-06-18
 spelling: cSpell:ignore creds Jiang Zhenli
-author: { name: Zhenli Jiang, position: Google }
+author: "Zhenli Jiang (Google)"
 ---
 
 We're pleased to announce support for _interceptors_ in [gRPC-web][] as of

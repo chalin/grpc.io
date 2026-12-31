@@ -2,9 +2,7 @@
 title: gRPC-Rust Client API Evolution (pt. 1/2)
 date: 2026-05-29
 spelling: cSpell:ignore Tokio
-author:
-  name: Doug Fawley
-  position: Google
+author: "Doug Fawley (Google)"
 ---
 
 ### PART 1

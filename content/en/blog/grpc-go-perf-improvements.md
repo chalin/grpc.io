@@ -1,8 +1,6 @@
 ---
 title: gRPC-Go performance Improvements
-author:
-  name: Mahak Mukhi
-  position: Google
+author: "Mahak Mukhi (Google)"
 date: 2017-08-22
 ---
 

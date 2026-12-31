@@ -1,9 +1,7 @@
 ---
 title: gRPC Motivation and Design Principles
 date: 2015-09-08
-author:
-  name: Louis Ryan
-  position: Google
+author: "Louis Ryan (Google)"
 ---
 
 ## Motivation

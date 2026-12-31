@@ -2,9 +2,7 @@
 title: Announcing out-of-the-box support for gRPC in the Flatbuffers serialization library
 date: 2017-08-17
 spelling: cSpell:ignore flatc Oortmerssen Wouter
-author:
-  name: Wouter van Oortmerssen
-  position: Google
+author: "Wouter van Oortmerssen (Google)"
 ---
 
 The recent release of Flatbuffers [version 1.7](https://github.com/google/flatbuffers/releases) introduced truly zero-copy support for gRPC out of the box.

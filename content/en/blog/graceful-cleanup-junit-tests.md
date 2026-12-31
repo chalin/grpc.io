@@ -1,10 +1,7 @@
 ---
 title: Gracefully clean up in gRPC JUnit tests
 date: 2018-06-26
-author:
-  name: Dapeng Zhang
-  link: https://github.com/dapengzhang0
-  position: Google
+author: "[Dapeng Zhang](https://github.com/dapengzhang0) (Google)"
 ---
 
 It is best practice to always clean up gRPC resources such as client channels, servers, and previously attached Contexts whenever they are no longer needed. 

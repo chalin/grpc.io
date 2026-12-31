@@ -2,9 +2,7 @@
 title: gRPC and Deadlines
 date: 2018-02-26
 spelling: cSpell:ignore chrono gflags Gráinne Sheerin
-author:
-  name: Gráinne Sheerin
-  position: Google SRE
+author: "Gráinne Sheerin (Google SRE)"
 ---
 
 **TL;DR: Always set a deadline**. This post explains why we recommend being deliberate about setting deadlines, with useful code snippets to show you how.

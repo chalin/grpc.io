@@ -1,9 +1,7 @@
 ---
 title: gRPC - now with easy installation
 date: 2016-04-04
-author:
-  name: Lisa Carey
-  position: Google
+author: "Lisa Carey (Google)"
 spelling: cSpell:ignore autofetch grpcio monodevelop pecl
 ---
 

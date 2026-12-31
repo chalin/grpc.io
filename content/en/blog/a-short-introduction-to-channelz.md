@@ -2,9 +2,7 @@
 spelling: cSpell:ignore channelz keepalives mainpage Yuxuan zpages
 title: A short introduction to Channelz
 date: 2018-09-05
-author:
-  name: Yuxuan Li
-  link: https://github.com/lyuxuan
+author: "[Yuxuan Li](https://github.com/lyuxuan)"
 ---
 
 Channelz is a tool that provides comprehensive runtime info about connections at

@@ -1,10 +1,7 @@
 ---
 title: gRPC in Helm
 date: 2017-05-15
-author:
-  name: Brian Hardock
-  position: Software engineer at [DEIS](https://deis.com), working on the [Helm](https://helm.sh) project
-  guest: true
+author: "Brian Hardock (Software engineer at [DEIS](https://deis.com), working on the [Helm](https://helm.sh) project) | Guest post"
 thumbnail: https://gabrtv.github.io/deis-dockercon-2014/img/DeisLogo.png
 ---
 

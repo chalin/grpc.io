@@ -1,11 +1,7 @@
 ---
 title: gRPC with REST and Open APIs
 date: 2016-05-09
-author:
-  name: Brandon Phillips
-  position: "[CoreOS](https://coreos.com)"
-  blurb: >
-    From this [original post](https://coreos.com/blog/grpc-protobufs-swagger.html), revised by Brandon Phillips, with additional content by Lisa Carey and others at Google.
+author: "Brandon Phillips ([CoreOS](https://coreos.com))"
 thumbnail: https://avatars2.githubusercontent.com/u/3730757?v=3&s=200
 spelling: cSpell:ignore etcd swaggerscreen
 ---
@@ -93,3 +89,5 @@ One last bonus: because we have an Open API specification, you can browse the Op
 <img src="/img/grpc-swaggerscreen.png" class="img-responsive" alt="gRPC/REST Open API document">
 
 We’ve taken a look at how to use gRPC to bridge to the world of REST. If you want to take a look at the complete project, check out the [repo on GitHub](https://github.com/philips/grpc-gateway-example). We think this pattern of using a single protobuf to describe an API leads to an easy to consume, flexible API framework, and we’re excited to leverage it in more of our projects.
+
+_From this [original post](https://coreos.com/blog/grpc-protobufs-swagger.html), revised by Brandon Phillips, with additional content by Lisa Carey and others at Google._

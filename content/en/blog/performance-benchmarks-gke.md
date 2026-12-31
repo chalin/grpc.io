@@ -1,11 +1,9 @@
 ---
 title: gRPC performance benchmarks on GKE
 date: 2022-03-01
-authors:
-  - name: Paulo Castello da Costa
-    link: https://github.com/paulosjca
-  - name: Jan Tattermusch
-    link: https://github.com/jtattermusch
+author: >-
+  [Paulo Castello da Costa](https://github.com/paulosjca),
+  [Jan Tattermusch](https://github.com/jtattermusch)
 ---
 
 [gRPC performance benchmarks][benchmarking] have now been transitioned to run on

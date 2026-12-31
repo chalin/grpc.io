@@ -2,11 +2,9 @@
 title: gRPC comes to Cloud Run
 date: 2020-03-17
 spelling: cSpell:ignore Belleville Wenlei
-authors:
-- name: Richard Belleville
-  link: https://github.com/gnossen
-- name: Wenlei He
-  link: https://github.com/wlhee
+author: >-
+  [Richard Belleville](https://github.com/gnossen),
+  [Wenlei He](https://github.com/wlhee)
 ---
 
 [Cloud Run][] is a serverless platform offered by Google Cloud that lets you run

@@ -108,6 +108,9 @@ $ npm run check-links:all
 
 We welcome issues and PRs! For details, see [Contribute][].
 
+For blog posts, put all authors in the `author` front matter field as a single
+Markdown string. For an example, see [Kotlin, meet gRPC][].
+
 [Contribute]: https://grpc.io/community/#contribute
 [dashboard]: https://app.netlify.com/teams/grpc/overview
 [deploy preview]: https://www.netlify.com/blog/2016/07/20/introducing-deploy-previews-in-netlify/
@@ -115,6 +118,7 @@ We welcome issues and PRs! For details, see [Contribute][].
 [grpc.io]: https://grpc.io
 [htmltest]: https://github.com/wjdp/htmltest
 [Hugo]: https://gohugo.io
+[Kotlin, meet gRPC]: content/en/blog/kotlin-meet-grpc.md
 [localhost:8888]: http://localhost:8888
 [LTS release]: https://nodejs.org/en/about/releases/
 [Netlify]: https://netlify.com

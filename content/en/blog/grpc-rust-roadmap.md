@@ -2,9 +2,7 @@
 title: gRPC-Rust Roadmap
 date: 2026-06-02
 spelling: cSpell:ignore
-author:
-  name: Doug Fawley
-  position: Google
+author: "Doug Fawley (Google)"
 ---
 
 With the [release of our client-side preview](../grpc-rust-announcement) done,

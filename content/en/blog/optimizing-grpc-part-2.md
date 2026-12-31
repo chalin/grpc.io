@@ -1,10 +1,7 @@
 ---
 title: So You Want to Optimize gRPC - Part 2
 date: 2018-04-16
-author:
-  name: Carl Mastrangelo
-  link: https://carlmastrangelo.com/
-  position: Google
+author: "[Carl Mastrangelo](https://carlmastrangelo.com/) (Google)"
 ---
 
 How fast is gRPC?  Pretty fast if you understand how modern clients and servers are built.  In

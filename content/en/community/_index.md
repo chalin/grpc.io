@@ -1,5 +1,6 @@
 ---
 title: Community
+type: page
 spelling: cSpell:ignore grpcio grpcmeetings subreddit youtube
 main_channels:
   - title: >

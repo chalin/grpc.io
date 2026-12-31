@@ -2,11 +2,7 @@
 title: The state of gRPC in the browser
 date: 2019-01-08
 spelling: cSpell:ignore Brandhorst envoyproxy Fibyl grpcweb grpcwebproxy grpcwebtext Johan npmjs restjson roadmap
-author:
-  name: Johan Brandhorst
-  link: https://jbrandhorst.com
-  position: Software Engineer at [InfoSum](https://www.infosum.com)
-  guest: true
+author: "[Johan Brandhorst](https://jbrandhorst.com) (Software Engineer at [InfoSum](https://www.infosum.com)) | Guest post"
 ---
 
 gRPC 1.0 was released in August 2016 and has since grown to become one of the

@@ -1,10 +1,7 @@
 ---
 title: gRPConf 2025 Announcement
 date: 2025-06-30
-author:
-  name: Cathy Zhao
-  position: Google
-  link: https://www.linkedin.com/in/cathy-zhao-42330b215
+author: "[Cathy Zhao](https://www.linkedin.com/in/cathy-zhao-42330b215) (Google)"
 ---
 
 Attention gRPC community!

@@ -1,9 +1,7 @@
 ---
 title: Announcing gRPC-JS 1.0
 date: 2020-04-20
-author:
-  name: Michael Lumish
-  link: https://github.com/murgatroid99
+author: "[Michael Lumish](https://github.com/murgatroid99)"
 ---
 
 We are excited to announce the release of version 1.0 of [**gRPC-JS**

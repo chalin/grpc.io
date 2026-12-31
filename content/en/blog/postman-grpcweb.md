@@ -1,10 +1,7 @@
 ---
 title: Can gRPC replace REST and WebSockets for Web Application Communication?
 date: 2023-12-04
-author:
-  name: Ian Douglas
-  position: Sr Developer Advocate, Postman
-  link: https://linkedin.com/in/iandouglas736
+author: "[Ian Douglas](https://linkedin.com/in/iandouglas736) (Sr Developer Advocate, Postman)"
 ---
 
 {{% alert color="info" %}}
