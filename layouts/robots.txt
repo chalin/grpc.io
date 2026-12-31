@@ -1,6 +1,5 @@
 User-agent: *
-Disallow: /get_grpcurl
-{{ range .Pages -}}
+{{ range site.RegularPages -}}
 {{ if in (lower .Params.robots) "noindex" -}}
 Disallow: {{ .RelPermalink }}$
 {{ end -}}
