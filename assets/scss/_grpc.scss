@@ -13,10 +13,9 @@ a > span > .fa-external-link-alt::before {
 
 // NAVBAR
 
-// Docsy includes the site name by default. This is in place
-// to hide the span text, leaving only the logo svg
+// The wordmark needs a text alternative for the home link.
 .td-navbar .navbar-brand__name {
-  display: none;
+  @include visually-hidden();
 }
 
 // This adds rounded corners to the search inputs, since a Docsy

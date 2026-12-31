@@ -34,6 +34,7 @@ params:
   gcs_engine_id: 788f3b1ec3a111a2f
   ui:
     navbar_logo: true
+    navbar_theme: dark
     navbar_translucent_over_cover_disable: true
     sidebar_menu_compact: true
 
