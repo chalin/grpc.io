@@ -1,9 +1,12 @@
 [build]
 publish = "public"
-command = "npm run build:preview"
+command = "npm run setup && npm run build:preview -- --baseURL \"${DEPLOY_PRIME_URL:-/}\" && make check-links"
+
+[build.environment]
+HTMLTEST = "go run github.com/wjdp/htmltest@v0.17.0"
 
 [context.production]
-command = "npm run build:production"
+command = "npm run setup && npm run build:production && make check-links"
 
 [[redirects]]
 from = "https://www.grpc.io/*"

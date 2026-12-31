@@ -1,4 +1,4 @@
-{{ $lang := lower ($.Page.Params.language | default $.Page.Params.title) -}}
+{{ $lang := lower (.Page.Params.language | default .Page.Title) -}}
 {{ $src_repo_url := $.Page.Params.src_repo | default (printf "https://github.com/grpc/grpc-%s" $lang) -}}
 {{ $src_repo_link := printf "[grpc-%s repo](%s)" $lang $src_repo_url -}}
 

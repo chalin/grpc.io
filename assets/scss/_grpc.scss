@@ -1,14 +1,3 @@
-/*
-NOTE: Alterations to Docsy typically use a "td" namespace,
-styles which utilize this should be commented to make it clear
-what the workaround is for
-*/
-
-// Make it clear that that clickable images open a Bootstrap modal
-.modal-trigger {
-  cursor: pointer;
-}
-
 // External link icon
 a > .fa-external-link-alt::before,
 a > span > .fa-external-link-alt::before {
@@ -18,20 +7,6 @@ a > span > .fa-external-link-alt::before {
   vertical-align: top;
 }
 
-.td-sidebar-nav a[target="_blank"]:after {
-  @extend .fas;
-  font-size: 50%;
-  margin-left: 3px;
-  opacity: 0.8;
-  vertical-align: text-top;
-  content: fa-content($fa-var-external-link-alt);
-}
-
-/*
-Docsy's 'cover/block' option for setting background images does
-not currently support svg's. This sets the background on hero
-sections site wide to the original site's background svg.
-*/
 .td-cover-block {
   background-image: url("/img/graphic-04.svg");
 }
@@ -40,13 +15,8 @@ sections site wide to the original site's background svg.
 
 // Docsy includes the site name by default. This is in place
 // to hide the span text, leaving only the logo svg
-.td-navbar .navbar-brand span:last-child {
+.td-navbar .navbar-brand__name {
   display: none;
-}
-
-// use variable for navbar z-index as banner z-index depends on it
-.td-navbar {
-  z-index: $navbar-z-index;
 }
 
 // This adds rounded corners to the search inputs, since a Docsy
@@ -56,20 +26,6 @@ sections site wide to the original site's background svg.
 }
 
 // DOCS
-
-.td-toc {
-  padding-top: 1rem;
-}
-
-// Extend the sidebar to the end of the visible page.
-.td-sidebar-toc {
-  height: initial;
-  padding-top: 4.75rem;
-}
-
-.td-sidebar-nav__section .ul-1 ul {
-  padding-left: 1rem;
-}
 
 // Custom in-page toc. Apply this class as a modifier on top of the Docsy-provided .td-toc
 .td-toc--inline {
@@ -127,19 +83,6 @@ sections site wide to the original site's background svg.
 // Without this the tables can have horribly narrow columns
 .td-content table {
   word-break: normal;
-}
-
-/* To ensure that the top page header and description are rendered
-above the inline ToC, this hides them from displaying in the main
-content block */
-body:not(.td-blog) .td-content:not(.list-page) {
-  & h1:first-child {
-    display: none;
-  }
-
-  & div.lead {
-    display: none;
-  }
 }
 
 // Spacing fix for page-meta-links. Whitespace in template is stripped in production.
@@ -258,29 +201,6 @@ c - Component (Aware of its content/context...)
 }
 
 // Object
-.o-banner {
-  width: 100%;
-  position: relative;
-  padding-top: 15px;
-  // keep banner's z-index value less than the navbar, so that banner moves beneath the navbar when user scrolls the page
-  z-index: $navbar-z-index - 1;
-  top: 4rem;
-  background: $light;
-  text-align: center;
-
-  & p {
-    padding: 0.5rem;
-  }
-  padding-bottom: 0.01rem;
-}
-
-// Ensure no empty space left when navbar changes it's position from fixed to relative on small screens
-@include media-breakpoint-down(sm){
-  .o-banner{
-    top: 0rem;
-  }
-}
-
 .o-icon {
   margin-right: 0.25rem;
 }

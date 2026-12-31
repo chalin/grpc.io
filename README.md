@@ -4,21 +4,28 @@ The [grpc.io][] site, built using [Hugo][] and hosted on [Netlify][].
 
 ## Build prerequisites
 
-To build and serve the site, you'll need the latest [LTS release][] of **Node**.
-Install it using **[nvm][]**, for example:
+Use the [Node.js LTS][LTS release] version in `.nvmrc`. With [nvm][], run
+these commands from a fresh clone:
 
 ```console
-$ nvm install --lts
+$ nvm install
 ```
 
 ## Setup
 
- 1. Clone this repo.
- 2. From a terminal window, change to the cloned repo directory.
- 3. Get NPM packages and git submodules, including the [Docsy][] theme:
-    ```console
-    $ npm install 
-    ```
+Initialize the [Docsy][] submodule, install the locked packages and set up
+Hugo. Repeat after updating the checkout. If your clone still has the old
+gRPC theme fork under `themes/docsy`, use a fresh clone.
+
+```console
+$ git submodule update --init --depth 1 -- themes/docsy
+$ npm ci
+$ npm run setup
+```
+
+Package installation runs without lifecycle scripts. The explicit setup step
+installs the theme's runtime dependencies and checks the Hugo download against
+the release checksum.
 
 ## Build the site
 
@@ -32,8 +39,8 @@ You'll find the generated site files in the `public` folder.
 
 ## Serve the site locally
 
-
-To locally serve the site at [localhost:8888][], run the following command:
+To serve the site at [localhost:8888][], run the following command. The local
+Hugo server doesn't apply Netlify redirects.
 
 ```console
 $ npm run serve
@@ -46,8 +53,9 @@ $ npm run serve
    - Update `config.yaml` with your GA Measurement ID:
 
    ```yaml
-   params:
-     googleAnalytics: "G-XXXXXXXXXX" # Replace with your GA Measurement ID
+   services:
+     googleAnalytics:
+       id: "G-XXXXXXXXXX" # Replace with your GA Measurement ID
    ```
     Verify GA setup using real-time reports to ensure data from your website is being tracked.
   
@@ -63,7 +71,7 @@ $ npm run serve
    
 Build the site by setting Hugo environment to production to make sure GA and GTM work.
 ```console
-$ HUGO_ENV=production npm run serve
+$ npm run serve -- --environment production
 ```
 
 ## Site deploys and PR previews
@@ -79,12 +87,16 @@ required.
 
 ## Check links
 
-If you have [htmltest][] in your path, then
-you can check the site's **internal** links by running this command:
+With `make` and [htmltest][] on your path, build and check the site's
+**internal** links:
 
 ```console
-$ npm run check-links
+$ npm test
 ```
+
+Netlify runs the same link checker through Go at the version pinned in
+`netlify.toml`. The build no longer downloads and runs an installer when
+`htmltest` is missing.
 
 You can check all links (internal and external) as well:
 

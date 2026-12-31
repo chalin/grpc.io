@@ -1,6 +1,6 @@
 ---
 title: Swift
-prog_lang_home: true
+no_list: true
 src_repo: https://github.com/grpc/grpc-swift-2
 content:
   - learn_more:

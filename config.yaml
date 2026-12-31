@@ -1,18 +1,19 @@
 baseURL: https://grpc.io/
 disableKinds: [taxonomy, term]
-googleAnalytics: G-8H17ZWYV40
+services:
+  googleAnalytics:
+    id: G-8H17ZWYV40
 
-theme: [docsy]
+theme: docsy/theme
 
 defaultContentLanguageInSubdir: false
 
 languages:
   en:
     title: gRPC
-    description: A high-performance, open source universal RPC framework
     contentDir: content/en
-    languageName: English
-    languageCode: en-us
+    label: English
+    locale: en-US
 
 enableGitInfo: true
 enableRobotsTXT: true
@@ -24,33 +25,17 @@ params:
   github_repo: *repo
   github_project_repo: *repo
   github_branch: main
-  branch: main
-  locale: en_US
   grpc_vers:
     core: v1.86.0
     go: v1.86.0
     java: v1.86.0
     node: "@grpc/grpc-js@1.9.0"
     rust: v0.9.0
-  font_awesome_version: 5.12.1
   gcs_engine_id: 788f3b1ec3a111a2f
   ui:
-    footer_about_disable: true
     navbar_logo: true
     navbar_translucent_over_cover_disable: true
     sidebar_menu_compact: true
-
-  show_banner: false
-
-  fonts:
-    - name: Open Sans
-      sizes: [300, 400, 600, 700]
-      type: sans_serif
-
-  logos:
-    navbar: grpc-horizontal-white.png
-    hero: grpc-logo.png
-    footer: grpc-horizontal-white.png
 
   links:
     user:
@@ -75,9 +60,10 @@ params:
         quickstart: "https://swiftpackageindex.com/grpc/grpc-swift-2/tutorials/grpccore/hello-world"
         basics: "https://swiftpackageindex.com/grpc/grpc-swift-2/tutorials/grpccore/route-guide"
 
-  mermaid:
-    enable: true
-    theme: "neutral"
+  docsy:
+    plugins:
+      mermaid:
+        options: '{"theme":"neutral"}'
 
 markup:
   goldmark:

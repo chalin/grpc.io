@@ -1,6 +1,6 @@
 ---
 title: Android Java
-layout: prog_lang_home
+no_list: true
 language: &lang Java
 linkTitle: *lang
 spelling: cSpell:ignore javadoc
@@ -15,3 +15,5 @@ content:
     - $src_repo_link
     - "[Download]($src_repo_url#download)"
 ---
+
+{{% docs/prog-lang-home-content %}}

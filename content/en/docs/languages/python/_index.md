@@ -1,6 +1,6 @@
 ---
 title: Python
-prog_lang_home: true
+no_list: true
 src_repo: https://github.com/grpc/grpc
 content:
   - learn_more:

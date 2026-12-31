@@ -1,6 +1,6 @@
 ---
 title: Go
-prog_lang_home: true
+no_list: true
 api_path: https://pkg.go.dev/google.golang.org/grpc
 content:
   - learn_more:

@@ -1,6 +1,6 @@
 ---
 title: Kotlin for Android
-layout: prog_lang_home
+no_list: true
 language: &lang Kotlin
 linkTitle: *lang
 api_path: https://javadocs.dev/io.grpc/grpc-kotlin-stub/latest
@@ -14,3 +14,5 @@ content:
     - $src_repo_link
     - "[Download](https://search.maven.org/search?q=g:io.grpc%20AND%20grpc-kotlin)"
 ---
+
+{{% docs/prog-lang-home-content %}}

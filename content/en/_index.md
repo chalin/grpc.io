@@ -1,5 +1,6 @@
 ---
 title: gRPC
+description: A high-performance, open source universal RPC framework
 features:
   - title: Simple service definition
     description: Define your service using Protocol Buffers, a powerful binary serialization toolset and language
@@ -15,11 +16,11 @@ features:
     icon: feature-4.svg
 ---
 
-{{< blocks/cover image_anchor="top" height="max" color="primary" >}}
-<img src="/img/logos/grpc-logo.png" class="grpc-logo" />
+{{% blocks/cover image_anchor="top" height="max" color="primary" %}}
+<img src="/img/logos/grpc-logo.png" class="grpc-logo" alt="gRPC" />
 <h2>A high performance, open source universal RPC framework</h2>
 <a
-	class="btn btn-lg btn-primary font-weight-bold my-4"
+	class="btn btn-lg btn-primary fw-bold my-4"
 	href="/docs/what-is-grpc/introduction"
 >
 Learn more
@@ -35,8 +36,9 @@ Learn more
 - [Rust]({{< relref "/docs/languages/rust/quickstart" >}})
 - [Python]({{< relref "/docs/languages/python/quickstart" >}})
 - [<i class="fas fa-ellipsis-h" aria-label="Supported languages"></i>]({{< relref "languages" >}})
+
 </div>
-{{< /blocks/cover >}}
+{{% /blocks/cover %}}
 
 <div class="container">
 
@@ -62,6 +64,8 @@ backend services.
 </div>
 
 {{< home/features >}}
+
 {{< home/used-by >}}
+
 {{< home/cncf >}}
 </div>

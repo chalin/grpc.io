@@ -1,6 +1,6 @@
 ---
 title: Kotlin
-prog_lang_home: true
+no_list: true
 api_path: https://javadocs.dev/io.grpc/grpc-kotlin-stub/latest
 content:
   - learn_more:

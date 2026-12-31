@@ -1,4 +1,3 @@
-[submodule "themes/docsy"]
+[submodule "docsy"]
 	path = themes/docsy
-	url = https://github.com/grpc/grpc.io-docsy.git
-	branch = grpc.io
+	url = https://github.com/docsy/docsy.git

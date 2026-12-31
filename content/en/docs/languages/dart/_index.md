@@ -1,6 +1,6 @@
 ---
 title: Dart
-prog_lang_home: true
+no_list: true
 api_path: https://pub.dev/documentation/grpc
 content:
   - learn_more:

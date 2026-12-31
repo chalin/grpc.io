@@ -1,4 +1,4 @@
-{{ $testimonials := site.Data.testimonials -}}
+{{ $testimonials := hugo.Data.testimonials -}}
 <div class="row c-testimonials">
 {{- range $testimonials -}}
   {{ $img   := printf "img/users/%s" .image | relURL -}}

@@ -1,6 +1,6 @@
 ---
 title: Rust
-prog_lang_home: true
+no_list: true
 api_path: https://docs.rs/grpc
 content:
   - learn_more:
